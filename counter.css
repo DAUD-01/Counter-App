@@ -1,0 +1,59 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&family=Mozilla+Headline:wght@200..700&display=swap');
+
+body{
+    font-family: "Mozilla Headline", serif;
+
+}
+#increment-btn{
+    margin-top: 100px;
+    padding: 20px 50px 20px 50px;
+    color: white;
+    background-color: rgb(75, 12, 12);
+    border-radius: 15%;
+    border: 1px solid white;
+    font-weight: 600;
+}
+#save-btn{
+    margin-top: 40px;
+    padding: 20px 65px 20px 65px;
+    color: white;
+    background-color: rgb(4, 59, 20);
+    border-radius: 15%;
+    border: 1px solid white;
+    font-weight: 600;
+}    
+h1{
+    font-size: 50px;
+    color: white;
+}
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     background-image: url("https://images.pling.com/img/00/00/62/69/92/1725271/sky-minimalist-151.jpg");
+    background-size: cover;
+}
+#content {
+    text-align: center;
+}
+#save-par {
+    color: white;
+    font-size: larger;
+    font-weight: 600;
+    margin-top: 50px;
+    width: 70%;
+    word-wrap: break-word;     
+    overflow-wrap: break-word;
+    margin-left: auto;
+    margin-right: auto;       
+}
+button:active {
+  transform: scale(0.94);   
+  background-color: #44444400;   
+  transition: 0.2s ease;
+}
+
